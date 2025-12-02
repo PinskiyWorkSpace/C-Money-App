@@ -1,0 +1,45 @@
+.wrapper {
+  background: var(--header);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px 60px 25px 20px;
+  height: 350px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--text) var(--header);
+}
+
+.wrapper::-webkit-scrollbar {
+  height: 12px;
+  width: 12px;
+}
+
+.wrapper::-webkit-scrollbar-track {
+  background: var(--header);
+}
+
+.wrapper::-webkit-scrollbar-thumb {
+  background-color: var(--text);
+  border-radius: 1px;
+  border: 3px solid var(--header);
+}
+
+.title {
+  font-family: Nunito;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 27px;
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    height: 330px;
+    padding-right: 20px;
+  }
+
+  .title {
+    text-align: center;
+  }
+}
